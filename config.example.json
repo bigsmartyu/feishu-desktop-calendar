@@ -1,0 +1,8 @@
+{
+  "app_id": "",
+  "app_secret": "",
+  "redirect_port": 18765,
+  "refresh_seconds": 60,
+  "sync_done_to_feishu": false,
+  "opacity": 0.92
+}
